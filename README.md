@@ -1,0 +1,1 @@
+# Facial Recognition Ethics\n\nFacial Recognition Ethics - Evidence-based systemic critique.\n\nKeywords: facial, recognition, ethics\n\nView full investigation: https://ai-labor-truth.manus.space
